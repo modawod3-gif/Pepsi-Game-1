@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Pepsi Bounce</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-page">
+      <section class="game-shell" aria-label="Pepsi Bounce Game">
+        <canvas id="gameCanvas" aria-label="Game canvas"></canvas>
+
+        <div id="hud" class="hud" aria-live="polite">Score: <span id="scoreValue">0</span></div>
+
+        <div id="overlay" class="overlay" role="dialog" aria-live="polite">
+          <h1 id="overlayTitle">Tap to Start</h1>
+          <p id="overlaySubtitle">1 tap = 1 bounce. Collect the cans.</p>
+          <button id="playAgainBtn" type="button" class="hidden">Play Again</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
